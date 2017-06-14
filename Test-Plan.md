@@ -23,16 +23,6 @@
 
 <sub>There will also be linked Test Cases belonging to the iteration test plan. A risk list for each test plan will not be accommodated since the risks are already defined in a separate document.</sub>
 
-#### Iterations / Test Reports
-
-* <sub>[4/4/2017-9/4/2017 - Iteration 1 / Test Report 1](https://github.com/1dv430/jp222vq-project/wiki/Test-Plan-&-Report-1)</sub>
-* <sub>[9/4/2017-16/4/2017 - Iteration 2 / Test Report 2](https://github.com/1dv430/jp222vq-project/wiki/Test-Plan-&-Report-2)</sub>
-* <sub>[16/4/2017-27/4/2017 - Iteration 3, 4 / Test Report 3](https://github.com/1dv430/jp222vq-project/wiki/Test-Plan-&-Report-3)</sub>
-* <sub>[27/4/2017-10/5/2017 - Iteration 5 / Test Report 4](https://github.com/1dv430/jp222vq-project/wiki/Test-Plan-&-Report-4)</sub>
-* <sub>[27/4/2017-10/5/2017 - Client Side / Test Report 5](https://github.com/1dv430/jp222vq-project/wiki/Test-Plan-&-Report-5)</sub>
-* <sub>[8/5/2017-15/5/2017 - Client Side / Test Report 6](https://github.com/1dv430/jp222vq-project/wiki/Test-Plan-&-Report-6)</sub>
-* <sub>[15/5/2017-28/5/2017 - Final Test Report](https://github.com/1dv430/jp222vq-project/wiki/Final-Test-Report)</sub>
-
 ## Requirements
 
 <sub>The tests will depict on these vital requirements:</sub>
