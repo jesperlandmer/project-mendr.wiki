@@ -10,6 +10,15 @@ Program WP Linneaus University
 
 This is the wiki homepage for the application Mendr. Here you'll find all the documentation necessary as well as the opportunity to follow the developing process. Under this and on the sidebar you'll find all the necessary documents.
 
+
+Home                       |Profile 
+:-------------------------:|:-------------------------:
+<a href="http://i.imgur.com/IaqDBFH.jpg"><img src="http://i.imgur.com/IaqDBFH.jpg" width="500"></a>  |  <a href="http://i.imgur.com/GhVqN7F.png"><img src="http://i.imgur.com/GhVqN7F.png" width="500"></a>
+**Map**                       |**Chat** 
+<a href="http://i.imgur.com/AAEotJw.png"><img src="http://i.imgur.com/AAEotJw.png" width="500"></a>  |  <a href="http://i.imgur.com/Z4EfPNH.png"><img src="http://i.imgur.com/Z4EfPNH.png" width="500"></a>
+**Add/Edit Activity**                       |**Activity Page** 
+<a href="http://i.imgur.com/hSTpOil.png"><img src="http://i.imgur.com/hSTpOil.png" width="500"></a>  |  <a href="http://i.imgur.com/LPm8xVd.png"><img src="http://i.imgur.com/LPm8xVd.png" width="500"></a>
+
 ----------------------------
 
 ### Documentation
