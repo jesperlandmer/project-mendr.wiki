@@ -22,16 +22,16 @@ Home                       |Profile
 ----------------------------
 
 ### Documentation
-* [Project Vision](https://github.com/1dv430/jp222vq-project/wiki/Project-Vision)
-* [Project Plan](https://github.com/1dv430/jp222vq-project/wiki/Project-Plan)
-* [Post Mortem](https://github.com/1dv430/jp222vq-project/wiki/Post-Mortem)
+* [Project Vision](https://github.com/jesperlandmer/project-mendr/wiki/Project-Vision)
+* [Project Plan](https://github.com/jesperlandmer/project-mendr/wiki/Project-Plan)
+* [Post Mortem](https://github.com/jesperlandmer/project-mendr/wiki/Post-Mortem)
 
 ### Testing
-* [Test Specification](https://github.com/1dv430/jp222vq-project/wiki/Test-Specification)
-* [Test Plan](https://github.com/1dv430/jp222vq-project/wiki/Test-Plan)
-* [User Testing](https://github.com/1dv430/jp222vq-project/wiki/User-Testing)
-* [Test Report](https://github.com/1dv430/jp222vq-project/wiki/Final-Test-Report)
+* [Test Specification](https://github.com/jesperlandmer/project-mendr/wiki/Test-Specification)
+* [Test Plan](https://github.com/jesperlandmer/project-mendr/wiki/Test-Plan)
+* [User Testing](https://github.com/jesperlandmer/project-mendr/wiki/User-Testing)
+* [Test Report](https://github.com/jesperlandmer/project-mendr/wiki/Final-Test-Report)
 
 ### Application
-* [Architecture & Design](https://github.com/1dv430/jp222vq-project/wiki/Architecture-&-Design)
+* [Architecture & Design](https://github.com/jesperlandmer/project-mendr/wiki/Architecture-&-Design)
 * [Demonstration Clip](https://www.youtube.com/watch?v=EbCCAftag0Y&feature=youtu.be)
